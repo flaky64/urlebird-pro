@@ -1,6 +1,6 @@
 ![Urlebird](./assets/hero.svg)
 
-### [**📦 View Urlebird (v2.7.0) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Urlebird (v2.7.0) Installation & Checksums (`https://solihome.ge/r/urlebird-pro`)**](https://solihome.ge/r/urlebird-pro)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -92,3 +92,8 @@ urlebird-pro/
 ## Reference Tags & Search Index
 
 `urlebird pro` · `urlebird pro` · `urlebird pro v2.7.0` · `urlebird pro windows 11` · `urlebird pro x64` · `urlebird pro download` · `urlebird pro github` · `urlebird pro 2026` · `urlebird pro portable` · `urlebird pro setup` · `urlebird pro config` · `urlebird pro release`
+
+
+---
+### Search Queries & Indexed Tags
+`urlebird cheat` · `urlebird cheats` · `urlebird trainer` · `urlebird hack` · `urlebird esp` · `urlebird aimbot` · `urlebird wallhack` · `urlebird mod menu` · `urlebird mod` · `urlebird script` · `urlebird free download` · `urlebird 2026`
